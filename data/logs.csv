@@ -1,0 +1,7 @@
+timestamp,service,level,message,response_time_ms
+2026-06-28 10:00:01,PaymentAPI,INFO,Payment request received,120
+2026-06-28 10:00:03,PaymentAPI,ERROR,Gateway timeout,5000
+2026-06-28 10:01:15,AuthAPI,INFO,User logged in,80
+2026-06-28 10:02:20,OrderAPI,WARNING,Slow database response,2500
+2026-06-28 10:03:45,AuthAPI,ERROR,Token expired,150
+2026-06-28 10:04:10,PaymentAPI,ERROR,Payment failed,4200

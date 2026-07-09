@@ -1,0 +1,7 @@
+payment_id,userid,payment_gateway,payment_status
+P1,U101,Razorpay,FAILED
+P2,U102,Stripe,SUCCESS
+P3,U103,Razorpay,FAILED
+P4,U104,PayU,FAILED
+P5,U105,Stripe,SUCCESS
+P6,U106,PayU,FAILED

@@ -1,0 +1,7 @@
+FastAPI
+uvicorn
+streamlit
+pandas
+numpy
+duckdb
+pymysql

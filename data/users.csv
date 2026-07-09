@@ -1,0 +1,7 @@
+user_id,name,email,plan,region
+U101,Alice Johnson,alice@example.com,Premium,North
+U102,Bob Smith,bob@example.com,Free,South
+U103,Charlie Brown,charlie@example.com,Premium,East
+U104,Diana Wilson,diana@example.com,Enterprise,West
+U105,Ethan Davis,ethan@example.com,Free,North
+U106,Fiona Miller,fiona@example.com,Premium,South
