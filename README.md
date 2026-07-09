@@ -30,7 +30,7 @@ An AI-powered Operations Intelligence Assistant that routes natural language ope
 
 #  Sequence Diagram
 
-![Sequence Diagram](assets/sequence.png)
+![Sequence Diagram](assets/seq.png)
 
 ---
 
